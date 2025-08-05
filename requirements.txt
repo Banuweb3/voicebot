@@ -1,0 +1,14 @@
+speechrecognition
+gtts
+playsound==1.2.2
+requests
+pyaudio
+gradio
+gtts
+requests
+groq
+pydub
+speechrecognition
+ffmpeg-python
+
+
